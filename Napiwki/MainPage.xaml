@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Napiwki.MainPage"
+             BackgroundColor="#F5F5F5">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="10" Padding="20">
+            <Label BackgroundColor="#2196F3" Text="Kalkulator napiwków"
+                   FontSize="28" Padding="20" TextColor="White" FontAttributes="Bold" />
+
+            <Label Text="Kwota rachunku:" />
+            <Entry x:Name="KwotaRachunkuEntry" Keyboard="Numeric" Placeholder="Wprowadź kwotę rachunku" />
+
+            <Label Text="Procent napiwku:" />
+            <Slider x:Name="ProcentNapiwkuSlider"
+                    Minimum="0"
+                    Maximum="30"
+                    Value="15"
+                    ValueChanged="ProcentNapiwkuSlider_ValueChanged" />
+            <Label x:Name="ProcentNapiwkuLabel" Text="Napiwek: 15%" />
+
+            <Button x:Name ="ObliczButton"
+                    BackgroundColor="#4CAF50"
+                    MinimumHeightRequest="50"
+                    TextColor="White"
+                    Text="Oblicz napiwek"
+                    Clicked="ObliczButton_Clicked" />
+            <Label Text="Kwota napiwku:" />
+            <Label x:Name="KwotaNapiwkuLabel" Text="0.00" />
+            <Label Text="Łączna kwota do zapłaty:" FontAttributes="Bold" FontSize="Medium" />
+            <Label x:Name="KwotaCalkowitaLabel" FontAttributes="Bold" FontSize="20" TextColor="#1976D2" Text="0.00" />
+            <Button x:Name="WyczyscButton"
+                    Text="Wyczyść"
+                    MinimumHeightRequest="50"
+                    TextColor="White"
+                    BackgroundColor="#FF9800"
+                    Clicked="WyczyscButton_Clicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
